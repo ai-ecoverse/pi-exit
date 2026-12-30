@@ -1,5 +1,7 @@
 # pi-exit
 
+![A pie with a small open door and an exit sign, crumbs leading out](https://raw.githubusercontent.com/ai-ecoverse/pi-exit/main/docs/hero.webp)
+
 **`/exit` for pi** — because freedom isn't just in the license.
 
 ## The Problem
